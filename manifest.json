@@ -1,0 +1,1 @@
+{"name": "سيزا", "short_name": "سيزا", "lang": "ar", "dir": "rtl", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#1D1D1B", "theme_color": "#1D1D1B", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
