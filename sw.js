@@ -1,4 +1,4 @@
-const V='siza-be0c65add0bf',F=['./','s-34b1e825781e.js','a-048d9e3e4c3b.bin','logo-w.png','logo-b.png','manifest.json','icon-192.png','badge.png'];
+const V='siza-771a27aa24f7',F=['./','s-dac349eddc00.js','a-64de430c68aa.bin','logo-w.png','logo-b.png','manifest.json','icon-192.png','badge.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||!(u.origin===location.origin||/fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)))return;
